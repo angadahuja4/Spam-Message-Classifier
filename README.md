@@ -40,18 +40,13 @@ I also tested the models on messages I wrote myself:
 
 ## How to Run
 
-1. Download `spam.csv` from the Kaggle link above and put it in this folder.
-2. Install the libraries:
+Download `spam.csv` from the Kaggle link above into this folder, then run:
 
-   pip install -r requirements.txt
 
-3. Train and save the model:
+pip install -r requirements.txt
+python spam_classifier.py
+python predict.py
 
-   python spam_classifier.py
-
-4. Check your own message:
-
-   python predict.py
 
 ## What I Want to Improve
 
