@@ -43,8 +43,8 @@ I also tested the models on messages I wrote myself:
 Download `spam.csv` from the Kaggle link above into this folder, then run:
 
 '''
-pip install -r requirements.txt
-python spam_classifier.py
+pip install -r requirements.txt,
+python spam_classifier.py,
 python predict.py
 '''
 
